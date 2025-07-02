@@ -1,0 +1,4 @@
+perplexity: 1.5036
+avg_repetition_score: 0.2183
+avg_diversity_score: 0.5412
+avg_jaccard_similarity: 0.1694

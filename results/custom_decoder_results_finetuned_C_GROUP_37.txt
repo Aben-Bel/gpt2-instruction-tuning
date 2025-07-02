@@ -1,0 +1,338 @@
+=== CUSTOM DECODER TEST RESULTS ===
+
+Test 1:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'temperature': 0.5}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+The fraction 4/16 is equivalent to 1/4 because it is equal to the sum of the fractions 1/4 and 1/16.
+--------------------------------------------------
+
+Test 2:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'do_sample': False}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+The fraction 4/16 is equivalent to 1/4 because it is equal to the sum of the two numbers. This is because the fraction 4/16 is equal to the sum of the two numbers, so the fraction 4
+--------------------------------------------------
+
+Test 3:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'top_k': 10}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+The fraction equivalent to 1/4 is 1/16 because it is the same as 1/4 multiplied by 2.
+--------------------------------------------------
+
+Test 4:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'top_k': 50}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+This fraction is equivalent to 1/4 because it is a fraction that is not equal to 1/4. This fraction can be expressed as a = 1/4, where a is equal to 1/4, and x
+--------------------------------------------------
+
+Test 5:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'top_p': 0.5}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+The fraction 4/16 is equivalent to 1/4 because it is a measure of the ratio of the sum of the squares of the squares of the two numbers. This is because the ratio of the squares of the two numbers
+--------------------------------------------------
+
+Test 6:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'top_p': 0.95}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+4/16 is equivalent to 1/8 because it is the inverse of 1/4. This means that 2/3 is equivalent to 4/16.
+--------------------------------------------------
+
+Test 7:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'temperature': 0.7, 'top_k': 50, 'top_p': 0.9, 'do_sample': True}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+The fraction equivalent to 1/4 is 2/16.
+--------------------------------------------------
+
+Test 8:
+Prompt: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+Config: {'temperature': 1.0, 'top_k': 40, 'top_p': 0.8, 'do_sample': True}
+Generated: Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+Explain why the following fraction is equivalent to 1/4
+
+### Input:
+4/16
+
+
+### Response:
+The fraction is equivalent to 0.15 because 4/16 is equal to 0.08.
+--------------------------------------------------
+
+Test 9:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'temperature': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+I had to make a difficult decision when I was working on a project. I had to make a difficult decision because I was faced with a difficult decision and I had to make a difficult decision that I was not prepared for.
+--------------------------------------------------
+
+Test 10:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'do_sample': False}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+I had to make a difficult decision when I was working on a project. I had to make a difficult decision because I had to make a difficult decision that I had to make in order to complete the project. I had to
+--------------------------------------------------
+
+Test 11:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'top_k': 10}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+I had to make a difficult decision in order to make a successful business decision. I had to decide between investing in an online store or a subscription-based model, and whether or not to continue my business as a freelance writer
+--------------------------------------------------
+
+Test 12:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'top_k': 50}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+When I was a student at my high school, I had to make a difficult decision. I had to decide between going for a hike or biking and staying in an apartment. On the first day, I decided to take the
+--------------------------------------------------
+
+Test 13:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'top_p': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+I had to make a difficult decision when I was trying to find a job. I had to make a difficult decision to find a job, and I had to make a difficult decision to make a good decision. I had to
+--------------------------------------------------
+
+Test 14:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'top_p': 0.95}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+During my last semester, I had to make a difficult decision because I felt overwhelmed and anxious. However, I made a wise decision to start the semester ahead of schedule and have the resources to complete it. It was a difficult
+--------------------------------------------------
+
+Test 15:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'temperature': 0.7, 'top_k': 50, 'top_p': 0.9, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+I once had to make a difficult decision. I had to decide between going to the store or going to the movies. I had to make the right decision and make sure I was safe.
+--------------------------------------------------
+
+Test 16:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+Config: {'temperature': 1.0, 'top_k': 40, 'top_p': 0.8, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe a time when you had to make a difficult decision.
+
+
+### Response:
+When I first started studying for my exam, I had to make a difficult decision. I had no idea what I was going to do, so I was unsure of how I would handle the situation. But as I continued to
+--------------------------------------------------
+

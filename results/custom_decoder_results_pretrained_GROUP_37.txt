@@ -1,0 +1,382 @@
+=== CUSTOM DECODER TEST RESULTS ===
+
+Test 1:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'temperature': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+1. Be aware of your body's metabolism.
+
+2. Eat well.
+
+3. Exercise regularly.
+
+4. Avoid excessive exercise.
+
+5. Avoid excessive exercise.
+
+6. Avoid excessive exercise.
+
+--------------------------------------------------
+
+Test 2:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'do_sample': False}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+1. Don't eat too much.
+
+2. Don't drink too much.
+
+3. Don't smoke.
+
+4. Don't smoke.
+
+5. Don't smoke.
+
+6. Don't smoke
+--------------------------------------------------
+
+Test 3:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'top_k': 10}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+#1: Get a good amount of sleep
+
+#2: Eat well
+
+#3: Exercise regularly
+
+#4: Drink plenty of water
+
+#5: Have fun
+
+#6: Take your time to rest
+--------------------------------------------------
+
+Test 4:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'top_k': 50}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+1. Use an aerobic exercise to keep your energy in balance.
+
+
+2. Try to have fun while doing it. It's important to know your limits. You won't get enough.
+
+3. If you're feeling too tired
+--------------------------------------------------
+
+Test 5:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'top_p': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Step 1: Keep your eyes open for the next step.
+
+Step 2: Make sure you're following the instructions.
+
+Step 3: Go through the instructions.
+
+Step 4: Write down the next step.
+
+Step
+--------------------------------------------------
+
+Test 6:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'top_p': 0.95}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+1. Make sure your body is properly warmed and well insulated.
+
+2. Be sure the muscles around your body are warmed.
+
+3. Keep an eye on your body temperature so that you don't have any cold sweats in your
+--------------------------------------------------
+
+Test 7:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'temperature': 0.7, 'top_k': 50, 'top_p': 0.9, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+1. Keep your body moving.
+
+2. Breathe.
+
+3. Keep your eyes open.
+
+4. Keep your mind focused.
+
+5. Keep your mind focused.
+
+6. Keep your mind focused
+--------------------------------------------------
+
+Test 8:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+Config: {'temperature': 1.0, 'top_k': 40, 'top_p': 0.8, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Give three tips for staying healthy.
+
+
+If you want to improve your fitness, you must start with something that works for you. One of the key to doing this is to keep a healthy diet. Eating well, exercising regularly, and taking care of your health are all good things.
+--------------------------------------------------
+
+Test 9:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'temperature': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+The first step is to define the structure of an atom. The first step is to define the structure of an atom. The first step is to define the structure of an atom. The first step is to define the structure of an atom. The
+--------------------------------------------------
+
+Test 10:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'do_sample': False}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+# The structure of an atom.
+
+# The structure of an atom.
+
+# The structure of an atom.
+
+# The structure of an atom.
+
+# The structure of an atom.
+
+# The structure of
+--------------------------------------------------
+
+Test 11:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_k': 10}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+struct MyStruct {
+
+struct Node {
+
+struct Name {
+
+struct NodeName {
+
+struct NameNodeName {
+
+};
+
+};
+
+}
+
+};
+
+#[inline]
+
+#[
+--------------------------------------------------
+
+Test 12:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_k': 50}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+If you have a list of the atoms of your task and want to see it for yourself, you can simply write the following message:
+
+{ "id" : "21000" , "size" : 5 , "value" :
+--------------------------------------------------
+
+Test 13:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_p': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+#define TEMPLATE_TYPE_BODY_NAME(struct atom_name *name) #define TEMPLATE_TYPE_BODY_NAME(struct atom_name *name) #define TEMPLATE_
+--------------------------------------------------
+
+Test 14:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_p': 0.95}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+This instruction provides a way to describe the structure of an atom.
+--------------------------------------------------
+
+Test 15:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'temperature': 0.7, 'top_k': 50, 'top_p': 0.9, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Instruction:
+
+Describe a task.
+
+### Instruction:
+
+Describe a task.
+
+### Instruction:
+
+Describe a task.
+
+### Instruction:
+
+Describe a task.
+
+###
+--------------------------------------------------
+
+Test 16:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'temperature': 1.0, 'top_k': 40, 'top_p': 0.8, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+The description begins with the word "atom." The description ends with the word "task."
+
+If the description begins with "task," then the task begins with the task. If the description begins with "task," then the task is completed
+--------------------------------------------------
+

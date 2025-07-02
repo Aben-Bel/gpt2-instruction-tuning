@@ -1,0 +1,290 @@
+=== CUSTOM DECODER TEST RESULTS ===
+
+Test 1:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'temperature': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are blue, yellow, and green.
+--------------------------------------------------
+
+Test 2:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'do_sample': False}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are blue, red, and green.
+--------------------------------------------------
+
+Test 3:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'top_k': 10}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are red, orange, and yellow.
+--------------------------------------------------
+
+Test 4:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'top_k': 50}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are red, blue, and orange.
+--------------------------------------------------
+
+Test 5:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'top_p': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are blue, green, and yellow.
+--------------------------------------------------
+
+Test 6:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'top_p': 0.95}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are yellow, orange, and blue.
+--------------------------------------------------
+
+Test 7:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'temperature': 0.7, 'top_k': 50, 'top_p': 0.9, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are blue, yellow, and orange.
+--------------------------------------------------
+
+Test 8:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+Config: {'temperature': 1.0, 'top_k': 40, 'top_p': 0.8, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+What are the three primary colors?
+
+
+### Response:
+The three primary colors are red, blue, and yellow.
+--------------------------------------------------
+
+Test 9:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'temperature': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is a small, dense, and highly reactive material composed of hydrogen, helium, and carbon. It is the main component of the periodic table and is made up of hydrogen, helium, and carbon. It is the
+--------------------------------------------------
+
+Test 10:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'do_sample': False}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is a solid or liquid object that is composed of two or more atoms. It is usually surrounded by a nucleus, a gas, and a nucleus surrounded by a gas. The nucleus is surrounded by a gas, and
+--------------------------------------------------
+
+Test 11:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_k': 10}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is a material that is composed of three main components: the nucleus, the outermost layer, and the outermost layer. The nucleus is responsible for the electrons in the nucleus, while the outermost layer is responsible
+--------------------------------------------------
+
+Test 12:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_k': 50}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is a solid-state solid, composed of three basic structures: a nucleus, a helium atom, and an outer shell. Each nucleus is composed of a nucleus with two helium atoms connected by a helium-rich gas
+--------------------------------------------------
+
+Test 13:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_p': 0.5}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is a material composed of two or more atoms arranged in a semicircular pattern. Each atom has a nucleus, which is a semicircular structure that forms the nucleus of the atom. The nucleus is surrounded by
+--------------------------------------------------
+
+Test 14:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'top_p': 0.95}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is composed of a nucleus, four electrons, two protons, and one neutrons. The nucleus consists of the two most elementary particles, a nucleus in hydrogen, and the two most elementary particles, electrons. A
+--------------------------------------------------
+
+Test 15:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'temperature': 0.7, 'top_k': 50, 'top_p': 0.9, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is a solid material that is made up of three or more protons, neutrons, and electrons. The three protons are protons, neutrons, and electrons. The neutrons are the electrons, and
+--------------------------------------------------
+
+Test 16:
+Prompt: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+Config: {'temperature': 1.0, 'top_k': 40, 'top_p': 0.8, 'do_sample': True}
+Generated: Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Describe the structure of an atom.
+
+
+### Response:
+An atom is a liquid or gas that is mostly composed of protons and neutrons. It is an essential component of the structure of a solid, as it is the one atom of the nucleus. The nucleus is the only
+--------------------------------------------------
+
